@@ -88,10 +88,38 @@
 
 ---
 
-### 🔨 Things I've Built
+### 🌟 Featured: [Riwork](https://riwork.io)
+
+**An AI mock-interview and candidate-screening platform**, which I founded and built solo. It's live at **[riwork.io](https://riwork.io)**.
+
+- 🎯 **The problem:** most AI interviewers are voice-only, so candidates end up talking to a blank screen. Riwork aims to make AI interviews feel like real ones.
+- 🧑‍🎓 **For job seekers:** practice realistic AI-led interviews, including live coding rounds, and get feedback
+- 🏢 **For companies:** a screening workspace that generates first-round interviews for candidates *(in progress)*
+- 🧠 **AI interviewer:** powered by Claude (Anthropic SDK), with an animated AI avatar on the roadmap
+- 💻 **Live coding:** a multi-language CodeMirror editor, with Python running in the browser through Pyodide
+- 📈 **Production-ready:** Sentry error monitoring and consent-based PostHog analytics
+
+<p>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Daily.co-1BEBB9?style=flat-square&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pyodide-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostHog-F9BD2B?style=flat-square&logo=posthog&logoColor=black" />
+</p>
+
+<p>
+  <a href="https://riwork.io"><img src="https://img.shields.io/badge/🚀%20Try%20Riwork-riwork.io-6C5CE7?style=for-the-badge" alt="Try Riwork" /></a>
+</p>
+
+---
+
+### 🔨 More Things I've Built
 
 - 🎙️ **Live Captions Browser Extension**: generates real-time captions for any video playing in the browser
-- 🧑‍💼 **AI Interview Platform**: a Next.js + TypeScript app with live video, an AI interviewer, and an in-browser code editor
 - 🎫 **Support Ticket Triage & Response Router**: Python, LangChain, and FastAPI service that classifies and routes customer tickets *(in progress)*
 - ⚽ **Ottawa Carleton Soccer League Website**: built and maintained the league's WordPress site ([ocslonline.ca](https://ocslonline.ca)), including scheduling, e-commerce, and role-based access
 - 🔁 **Enterprise Finance Automations**: Power Automate + REST API integrations with Oracle Cloud, SharePoint audit pipelines, and error tracking
