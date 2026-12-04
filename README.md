@@ -1,11 +1,11 @@
 <h1 align="center">👋 Hi, I'm Rutvik Patel</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=AI+%26+Automation+Developer;Building+AI+Agents+%26+LLM+Apps;Power+Platform+%7C+Python+%7C+TypeScript;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=AI+%26+Automation+Support+Engineer;Automating+Support+with+AI+Agents;3%2B+Years+of+24%2F7+Production+Support;Open+to+Work+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🟢%20Open%20to%20Work-AI%20%26%20Automation%20Roles-2ea44f?style=for-the-badge" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/🟢%20Open%20to%20Work-AI%20%26%20Automation%20Support%20Engineering-2ea44f?style=for-the-badge" alt="Open to Work" />
 </p>
 
 <p align="center">
@@ -18,9 +18,10 @@
 
 ### 👨‍💻 About Me
 
-- 🔍 **Looking for:** Roles in **AI development and automation**, such as AI/LLM developer, automation engineer, or Copilot Studio / Power Platform developer *(Canada · remote or hybrid)*
-- 💼 **Experience:** 3+ years as a **Systems Developer** at Co-operators, where I automated finance workflows with Power Automate (including Copilot AI), built REST API integrations with Oracle Cloud, developed full-stack Angular/Node.js apps, and handled 24/7 production support
-- 🤖 **Building now:** AI agents and LLM apps with Python, LangChain, FastAPI, and the Anthropic and OpenAI APIs
+- 🔍 **Looking for:** **Support Engineering roles focused on AI and automation**, such as AI support engineer, technical support engineer, automation support engineer, or support operations / Copilot Studio developer *(Canada · remote or hybrid)*
+- 🛟 **Support background:** 3+ years as a **Systems Developer** at Co-operators, where I was on 24/7 on-call production support for finance systems (Oracle EPM). That meant troubleshooting incidents, analyzing root causes, managing user access, and keeping several hosted environments running.
+- ⚙️ **Automation background:** I cut out manual support work by building Power Automate workflows (including with Copilot AI), REST API integrations with Oracle Cloud, automated error tracking and logging, and SharePoint audit pipelines
+- 🤖 **Building now:** AI tools for support teams, including an LLM ticket triage and response router (Python, LangChain, FastAPI) and AI agents built on the Anthropic and OpenAI APIs
 - 🎓 **Education:** Honours BSc Computer Science at the **University of Ottawa** (finishing part-time online) · Computer Programming diploma from **Algonquin College**
 - 🛠️ **How I work:** Hands-on. I learn fastest by shipping real projects.
 
@@ -120,7 +121,7 @@
 ### 🔨 More Things I've Built
 
 - 🎙️ **Live Captions Browser Extension**: generates real-time captions for any video playing in the browser
-- 🎫 **Support Ticket Triage & Response Router**: Python, LangChain, and FastAPI service that classifies and routes customer tickets *(in progress)*
+- 🎫 **Support Ticket Triage & Response Router**: an AI service that classifies incoming support tickets, routes them to the right team, and drafts responses (Python, LangChain, OpenAI, FastAPI) *(in progress)*
 - ⚽ **Ottawa Carleton Soccer League Website**: built and maintained the league's WordPress site ([ocslonline.ca](https://ocslonline.ca)), including scheduling, e-commerce, and role-based access
 - 🔁 **Enterprise Finance Automations**: Power Automate + REST API integrations with Oracle Cloud, SharePoint audit pipelines, and error tracking
 
@@ -143,4 +144,4 @@
   <img src="https://komarev.com/ghpvc/?username=pate0845&color=7aa2f7&style=flat-square&label=Profile+Views" alt="Profile views" />
 </p>
 
-<p align="center"><b>💡 Hiring for AI or automation work? I'd love to chat. <a href="mailto:orelic786@gmail.com">Email me</a> or connect on <a href="https://www.linkedin.com/in/rutvikpatel99/">LinkedIn</a>.</b></p>
+<p align="center"><b>💡 Hiring a support engineer who automates with AI? I'd love to chat. <a href="mailto:orelic786@gmail.com">Email me</a> or connect on <a href="https://www.linkedin.com/in/rutvikpatel99/">LinkedIn</a>.</b></p>
