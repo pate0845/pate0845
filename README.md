@@ -81,6 +81,7 @@
 | **SQL Relational Databases** | freeCodeCamp.org | ✅ Certified |
 
 <p>
+  <img src="https://img.shields.io/badge/Microsoft-AB--620-0078D4?style=for-the-badge&logo=copilot&logoColor=white" alt="Microsoft Ab-620" />
   <img src="https://img.shields.io/badge/Microsoft-PL--900-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft PL-900" />
   <img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft AZ-900" />
   <img src="https://img.shields.io/badge/UBC-CEH%20Training-002145?style=for-the-badge&logoColor=white" alt="UBC CEH Training" />
