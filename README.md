@@ -73,6 +73,7 @@
 
 | Certification | Issuer | Status |
 |---|---|---|
+| **Microsoft Certified: AI Agent Builder Associate (AB-620)** | Microsoft · Power Platform | ✅ Certified |
 | **Microsoft Certified: Power Platform Fundamentals (PL-900)** | Microsoft · Power Platform | ✅ Certified |
 | **Microsoft Certified: Azure Fundamentals (AZ-900)** | Microsoft · Azure | ✅ Certified |
 | **Certified Ethical Hacking Training (CEH)** | University of British Columbia | ✅ Completed |
